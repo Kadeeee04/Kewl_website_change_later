@@ -1,0 +1,14 @@
+:root {
+    --colour-background: blanchedalmond;
+}
+
+.container {
+    display: flex;
+    flex-direction: row;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.image {
+    flex: 1;
+}
